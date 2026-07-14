@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Profile%20Views-1025-8A2BE2?style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=bladas&label=Profile%20Views&color=8A2BE2&style=flat" alt="Profile views" />
 </p>
 
 <p align="center">
